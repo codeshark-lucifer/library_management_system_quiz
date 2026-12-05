@@ -1,0 +1,41 @@
+## Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Build output
+[Bb]in/
+[Oo]bj/
+
+## Test results and coverage
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+## NuGet
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+
+## Publish and generated files
+publish/
+artifacts/
+*.pdb
+
+## Logs
+*.log
+
+## OS files
+.DS_Store
+Thumbs.db
+
+## Local database and secrets
+*.db
+*.sqlite
+*.sqlite3
+appsettings.Local.json
+.env
